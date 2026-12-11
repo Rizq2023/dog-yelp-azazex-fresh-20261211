@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde/RizQ2023/dog-yelp-azazex-fresh-20261211/rank.svg)](https://make.fun/bounty/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde)
 [![reward](https://make.fun/badge/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde/RizQ2023/dog-yelp-azazex-fresh-20261211/reward.svg)](https://make.fun/bounty/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde)
 
-A two-star Yelp review from a dog whose human hides pills in cheese — now inspected slice by slice, billed one sausage per search.
+A two-star Yelp review from a dog whose human hides pills in cheese — so the dog hides its own pills in his lunch, and now the human never misses a dose.
 
 ## Run it
 
